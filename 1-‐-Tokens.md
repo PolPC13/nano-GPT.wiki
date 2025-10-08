@@ -1,5 +1,5 @@
 # Explicar tokenización y cual seleccionamos para el modelo. 
-
+onvertimos el texto en números, en tokens, y ahora tenemos secuencias como [23, 41, 38, 5] para representar "Hola".
 
 
 
