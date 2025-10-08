@@ -1,5 +1,10 @@
 # Explicar tokenización y cual seleccionamos para el modelo. 
+
+
+
+
 Tokenización a Nivel de Carácter (Character-Level)
+
 Para preparar nuestro dataset catalan_medieval_train.txt para el entrenamiento del modelo, hemos optado por una tokenización a nivel de carácter (character-level).
 
 ¿Qué es y por qué usarla? 💡
